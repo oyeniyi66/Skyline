@@ -6,7 +6,7 @@
 
 **Weather and walking, together in one calm, sky-inspired app.**
 
-[![Try it live](https://img.shields.io/badge/▶%20Try%20it%20live%20in%20your%20browser-Appetize.io-5AA9FF?style=for-the-badge)](https://appetize.io/app/b_5sddzyilxlt7dnzh7mkyl6ivom)
+[![Try it live](https://img.shields.io/badge/▶%20Try%20it%20live%20in%20your%20browser-Appetize.io-5AA9FF?style=for-the-badge)](https://appetize.io/app/b_gn4a7ad4cguwwebwhvtmzjsa24)
 
 Runs in an Android emulator right in your browser. No install needed.
 
@@ -45,7 +45,7 @@ Skyline is a Flutter app that pairs live weather with step tracking, then connec
 
 Open the live demo and tap around, no sign-up needed:
 
-**https://appetize.io/app/b_5sddzyilxlt7dnzh7mkyl6ivom**
+**https://appetize.io/app/b_gn4a7ad4cguwwebwhvtmzjsa24**
 
 ## Built with
 
